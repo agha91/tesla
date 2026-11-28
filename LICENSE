@@ -17,3 +17,5 @@ ARISING FROM THE USE OF THE WORK.
 The bundled game "Super Mario" (game.enc) is third-party content (Nintendo characters and the PlayMario code). It is not owned by the author of this Work and is not covered by this license.
 
 The map uses Leaflet (c) Vladimir Agafonkin, BSD-2-Clause, and OpenStreetMap data (c) OpenStreetMap contributors, available under the ODbL (openstreetmap.org/copyright). Those are not covered by this license.
+
+Hand tracking uses MediaPipe Hands (c) Google, licensed under the Apache License 2.0 (see LICENSE-Apache-2.0.txt). It is not covered by this license.
